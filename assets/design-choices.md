@@ -1,0 +1,3 @@
+# IDR Design Choices
+
+The logo uses a fractured isometric cube to represent the complex, multifaceted nature of digital risk and structure, with the offset segments conveying resilience and systematic analysis. The primary color palette relies on a bold, alert orange (`#FF5A00`) alongside stark black and white to evoke a modern, high-stakes technology environment while maintaining an academic aesthetic. Typography is set in a robust, clean sans-serif font to ensure the brand implies authority, trustworthiness, and legibility at any scale, reinforcing IDR’s role as an industry-leading institute.
